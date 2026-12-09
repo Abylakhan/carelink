@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- CARELINK белгісі: екі жарты (отбасы мен маман) қосылып, ортадағы баланы (нүкте) қоршайтын жүрек құрайды. -->
+  <defs>
+    <linearGradient id="cl-bg" x1="6" y1="2" x2="42" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1C8C82"/>
+      <stop offset=".55" stop-color="#0E6B66"/>
+      <stop offset="1" stop-color="#084543"/>
+    </linearGradient>
+    <radialGradient id="cl-glow" cx="12" cy="8" r="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cl-peach" x1="26" y1="12" x2="34" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD6BE"/>
+      <stop offset="1" stop-color="#F0895A"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="14" fill="url(#cl-bg)"/>
+  <rect width="48" height="48" rx="14" fill="url(#cl-glow)"/>
+  <path d="M25.2 36.9C33.9 30.8 38.6 25.1 37.5 18.6C36.6 13.1 30.2 11 26.1 14.5C25.5 15 25.1 15.6 24.8 16.3"
+        fill="none" stroke="url(#cl-peach)" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M22.8 36.9C14.1 30.8 9.4 25.1 10.5 18.6C11.4 13.1 17.8 11 21.9 14.5C22.5 15 22.9 15.6 23.2 16.3"
+        fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/>
+  <circle cx="24" cy="25.2" r="2.7" fill="#FFE3D3"/>
+</svg>

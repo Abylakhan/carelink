@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">
+  <!-- Аурухана иллюстрациясы (фон үшін, CSS арқылы бұлыңғыр/күңгірт етіледі). Барлық элемент қолдан салынған. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CFE8EA"/>
+      <stop offset=".7" stop-color="#EEF3EE"/>
+      <stop offset="1" stop-color="#F6F1EA"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="1290" cy="170" r="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE2CC"/>
+      <stop offset="1" stop-color="#FFE2CC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E8F0F0"/>
+    </linearGradient>
+    <linearGradient id="wallShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E3ECEC"/>
+      <stop offset="1" stop-color="#D3E1E2"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A8D3D6"/>
+      <stop offset="1" stop-color="#7FB7BC"/>
+    </linearGradient>
+    <pattern id="win" x="576" y="232" width="56" height="64" patternUnits="userSpaceOnUse">
+      <rect x="10" y="12" width="36" height="40" rx="5" fill="url(#glass)"/>
+      <rect x="10" y="12" width="36" height="12" rx="5" fill="#fff" opacity=".35"/>
+    </pattern>
+    <pattern id="winSmall" x="271" y="412" width="48" height="58" patternUnits="userSpaceOnUse">
+      <rect x="9" y="12" width="30" height="34" rx="4" fill="url(#glass)"/>
+      <rect x="9" y="12" width="30" height="10" rx="4" fill="#fff" opacity=".3"/>
+    </pattern>
+    <pattern id="winSmallR" x="1046" y="372" width="48" height="58" patternUnits="userSpaceOnUse">
+      <rect x="9" y="12" width="30" height="34" rx="4" fill="url(#glass)"/>
+      <rect x="9" y="12" width="30" height="10" rx="4" fill="#fff" opacity=".3"/>
+    </pattern>
+    <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CFE5D6"/>
+      <stop offset="1" stop-color="#B7D8C3"/>
+    </linearGradient>
+  </defs>
+
+  <!-- аспан -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#sun)"/>
+  <g fill="#fff" opacity=".85">
+    <ellipse cx="260" cy="170" rx="120" ry="34"/><ellipse cx="330" cy="148" rx="70" ry="40"/>
+    <ellipse cx="1080" cy="120" rx="140" ry="30"/><ellipse cx="1150" cy="100" rx="70" ry="34"/>
+    <ellipse cx="1460" cy="250" rx="110" ry="26"/>
+  </g>
+
+  <!-- алыстағы қала сұлбасы -->
+  <g fill="#BFD7D6" opacity=".7">
+    <rect x="40" y="470" width="120" height="300" rx="8"/><rect x="180" y="420" width="80" height="350" rx="8"/>
+    <rect x="1380" y="440" width="110" height="330" rx="8"/><rect x="1500" y="500" width="90" height="270" rx="8"/>
+  </g>
+
+  <!-- сол қанат -->
+  <rect x="250" y="390" width="330" height="380" rx="10" fill="url(#wallShade)"/>
+  <rect x="250" y="380" width="330" height="22" rx="8" fill="#0E6B66" opacity=".85"/>
+  <rect x="271" y="412" width="288" height="348" fill="url(#winSmall)"/>
+
+  <!-- оң қанат -->
+  <rect x="1020" y="350" width="340" height="420" rx="10" fill="url(#wallShade)"/>
+  <rect x="1020" y="340" width="340" height="22" rx="8" fill="#0E6B66" opacity=".85"/>
+  <rect x="1046" y="372" width="288" height="348" fill="url(#winSmallR)"/>
+
+  <!-- негізгі корпус -->
+  <rect x="560" y="200" width="480" height="570" rx="14" fill="url(#wall)"/>
+  <rect x="560" y="186" width="480" height="30" rx="10" fill="#0E6B66"/>
+  <rect x="576" y="232" width="448" height="384" fill="url(#win)"/>
+
+  <!-- айқыш белгісі -->
+  <g transform="translate(800 120)">
+    <rect x="-62" y="-62" width="124" height="124" rx="30" fill="#fff" stroke="#E4ECEC" stroke-width="4"/>
+    <rect x="-16" y="-44" width="32" height="88" rx="8" fill="#E0625A"/>
+    <rect x="-44" y="-16" width="88" height="32" rx="8" fill="#E0625A"/>
+  </g>
+  <rect x="790" y="182" width="20" height="18" fill="#D3E1E2"/>
+
+  <!-- кіреберіс -->
+  <rect x="660" y="640" width="280" height="130" rx="8" fill="#DCE8E8"/>
+  <rect x="640" y="624" width="320" height="28" rx="10" fill="#0E6B66"/>
+  <rect x="700" y="664" width="200" height="106" rx="6" fill="url(#glass)"/>
+  <rect x="798" y="664" width="4" height="106" fill="#E8F0F0"/>
+  <rect x="680" y="652" width="10" height="118" fill="#C9D9DA"/>
+  <rect x="910" y="652" width="10" height="118" fill="#C9D9DA"/>
+
+  <!-- жер, жол -->
+  <rect x="0" y="760" width="1600" height="140" fill="url(#lawn)"/>
+  <path d="M700 770 L900 770 L1010 900 L590 900 Z" fill="#EDE6DA"/>
+  <rect x="0" y="760" width="1600" height="8" fill="#A9CDB6" opacity=".6"/>
+
+  <!-- ағаштар -->
+  <g>
+    <rect x="200" y="690" width="12" height="80" rx="4" fill="#8A6F55"/>
+    <circle cx="206" cy="660" r="52" fill="#7DBB98"/><circle cx="180" cy="680" r="34" fill="#8CC5A6"/>
+    <rect x="470" y="700" width="10" height="70" rx="4" fill="#8A6F55"/>
+    <circle cx="475" cy="676" r="40" fill="#8CC5A6"/>
+    <rect x="1140" y="700" width="10" height="70" rx="4" fill="#8A6F55"/>
+    <circle cx="1145" cy="674" r="42" fill="#7DBB98"/>
+    <rect x="1420" y="684" width="12" height="86" rx="4" fill="#8A6F55"/>
+    <circle cx="1426" cy="650" r="56" fill="#8CC5A6"/><circle cx="1458" cy="672" r="34" fill="#7DBB98"/>
+  </g>
+
+  <!-- жедел жәрдем көлігі -->
+  <g transform="translate(1000 720)">
+    <rect x="0" y="0" width="190" height="78" rx="14" fill="#fff" stroke="#DDE7E7" stroke-width="3"/>
+    <path d="M190 22 h34 l30 30 v26 h-64 z" fill="#fff" stroke="#DDE7E7" stroke-width="3"/>
+    <path d="M196 28 h24 l22 22 h-46 z" fill="url(#glass)"/>
+    <rect x="0" y="44" width="254" height="12" fill="#E0625A"/>
+    <rect x="60" y="12" width="12" height="28" rx="3" fill="#E0625A"/><rect x="52" y="20" width="28" height="12" rx="3" fill="#E0625A"/>
+    <circle cx="50" cy="82" r="18" fill="#37474F"/><circle cx="50" cy="82" r="7" fill="#CFD8DC"/>
+    <circle cx="206" cy="82" r="18" fill="#37474F"/><circle cx="206" cy="82" r="7" fill="#CFD8DC"/>
+    <rect x="120" y="-10" width="30" height="10" rx="4" fill="#5DA9E9"/>
+  </g>
+</svg>

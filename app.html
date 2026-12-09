@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CARELINK демо</title>
+  <meta name="description" content="CARELINK интерактивті демо қосымшасы: ата-ана, маман, жүргізуші және әкімші рөлдері. Деректер ойдан құрастырылған және тек браузерде сақталады.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FBF8F4">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body class="app-body">
+  <a class="skip-link" href="#view" data-i18n>Негізгі мазмұнға өту</a>
+
+  <header class="app-header">
+    <div class="container app-header-inner">
+      <a class="brand" href="index.html" data-landing-link data-i18n-aria aria-label="CARELINK — жоба сайтына оралу">
+        <img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="40" height="40">
+        <span class="brand-name">CARE<span class="brand-accent">LINK</span></span>
+        <span class="demo-pill" data-i18n>Демо</span>
+      </a>
+      <div class="header-tools">
+        <div class="lang-switch" id="lang-switch" role="group" data-i18n-aria aria-label="Тіл"></div>
+        <button type="button" class="btn btn-ghost btn-sm" id="reset-demo">
+          <svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg>
+          <span data-i18n>Демо деректерді қалпына келтіру</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="demo-notice" role="note">
+    <div class="container demo-notice-inner">
+      <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+      <p><strong data-i18n>Демо режимі.</strong> <span data-i18n>Барлық маман, жүргізуші, бала және сұрау ойдан құрастырылған. Деректер тек осы браузерде (localStorage) сақталады және ешқандай нақты қызметке жіберілмейді. Хабарламалар, GPS бақылау және төлемдер қосылмаған.</span></p>
+    </div>
+    <p class="container storage-note" id="storage-note" hidden data-i18n>Браузер деректерді сақтауға рұқсат бермеді: өзгерістер бетті жаңартқанда жойылады.</p>
+  </div>
+
+  <nav class="role-nav" id="role-nav" data-i18n-aria aria-label="Демо рөлдері"></nav>
+
+  <div class="container app-shell">
+    <nav class="sub-nav" id="sub-nav" aria-label="Бөлімдер"></nav>
+    <main id="view" class="view" tabindex="-1">
+      <noscript><p class="noscript">Демо қосымшаны пайдалану үшін браузерде JavaScript қосулы болуы керек. / Для работы демо включите JavaScript в браузере.</p></noscript>
+    </main>
+  </div>
+
+  <footer class="app-footer">
+    <div class="container">
+      <p><span data-i18n>CARELINK — браузерде жұмыс істейтін демо. Бұл нақты күтім немесе көлік қызметі емес.</span> <a href="index.html" data-landing-link data-i18n>Жоба туралы</a></p>
+      <p class="credit"><span data-i18n>Фон фотосы:</span> <a href="https://unsplash.com/photos/modern-hospital-building-with-trees-in-foreground-aYvI1HC7wM0" target="_blank" rel="noopener">LEDC / Unsplash</a></p>
+    </div>
+  </footer>
+
+  <div class="toasts" id="toasts"></div>
+  <dialog id="app-dialog" class="dialog"></dialog>
+
+  <script type="module" src="assets/js/app/main.js"></script>
+</body>
+</html>

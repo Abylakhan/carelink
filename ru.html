@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CARELINK — поддержка для ребёнка на одной платформе</title>
+  <meta name="description" content="CARELINK — проект цифровой платформы, которая связывает родителей детей с особыми потребностями со специалистами, услугами обучения и реабилитации на дому и доступным транспортом.">
+  <meta name="theme-color" content="#FBF8F4">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CARELINK — поддержка для ребёнка на одной платформе">
+  <meta property="og:description" content="Проект платформы, которая связывает родителей со специалистами, услугами обучения и реабилитации на дому и доступным транспортом.">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="kk_KZ">
+  <link rel="alternate" hreflang="kk" href="index.html">
+  <link rel="alternate" hreflang="ru" href="ru.html">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- Белгішелер жиынтығы -->
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M3 16.5V10a2 2 0 0 1 2-2h9.5l4 4H19a2 2 0 0 1 2 2v2.5"/><circle cx="7.5" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9.5 17H15M3 16.5V17h2.5M19 17h2v-.5"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2" transform="rotate(8 17.5 6.5)"/><rect x="3" y="14" width="7" height="7" rx="2" transform="rotate(-6 6.5 17.5)"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2v0a2 2 0 0 0 2 2h13"/><path d="M8 7h7"/></symbol>
+  <symbol id="i-steth" viewBox="0 0 24 24"><path d="M6 3H5v6a5 5 0 0 0 10 0V3h-1"/><path d="M10 14v1.5a5 5 0 0 0 10 0V13"/><circle cx="20" cy="11" r="2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-access" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5c2.3.7 4.6 1 7 1s4.7-.3 7-1M12 9.5V14m0 0-3 6.5m3-6.5 3 6.5"/></symbol>
+  <symbol id="i-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.7 1.7 3.3-3.2"/><path d="M8.5 14 7 21l5-2.5 5 2.5-1.5-7"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14h6"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.2a4.2 4.2 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></symbol>
+  <symbol id="i-type" viewBox="0 0 24 24"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></symbol>
+  <symbol id="i-tap" viewBox="0 0 24 24"><path d="M9 12V5.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0V12m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-.6a6 6 0 0 1-4.9-2.6l-2.3-3.3a1.6 1.6 0 0 1 2.5-2L9 15"/></symbol>
+  <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6-5.7-6-11a6 6 0 0 1 12 0c0 5.3-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Перейти к основному содержанию</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="CARELINK — главная">
+      <img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="40" height="40">
+      <span class="brand-name">CARE<span class="brand-accent">LINK</span></span>
+    </a>
+
+    <a class="lang-link" href="index.html" hreflang="kk" lang="kk" aria-label="Сайттың қазақша нұсқасы">ҚАЗ</a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+      <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      <span class="sr-only">Открыть меню</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Основное меню">
+      <ul>
+        <li><a href="#problem">Проблема</a></li>
+        <li><a href="#how">Как это работает</a></li>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#safety">Безопасность</a></li>
+        <li><a href="#about">О проекте</a></li>
+      </ul>
+      <a class="btn btn-primary btn-sm nav-cta" href="app.html?lang=ru">Открыть демо</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1. Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="hero-photo"></span>
+      <span class="hero-frost"></span>
+      <span class="blob blob-a"></span>
+      <span class="blob blob-b"></span>
+      <span class="blob blob-c"></span>
+    </div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="status-badge reveal"><span class="dot" aria-hidden="true"></span>Проект в разработке</p>
+        <h1 id="hero-title" class="hero-title reveal" style="--d:60ms">CARELINK</h1>
+        <p class="hero-tagline reveal" style="--d:120ms">Поддержка, нужная ребёнку, — <span class="hl">на одной платформе</span>.</p>
+        <p class="hero-lead reveal" style="--d:180ms">
+          CARELINK — проект цифровой платформы, которая связывает родителей детей с особыми потребностями со специалистами, услугами обучения и реабилитации на дому и доступным транспортом. Наша цель — сделать поддержку, нужную каждому ребёнку, доступной, согласованной и безопасной.
+        </p>
+        <div class="hero-actions reveal" style="--d:240ms">
+          <a class="btn btn-primary btn-lg" href="#how">
+            Посмотреть, как это работает
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="app.html?lang=ru">Открыть интерактивное демо</a>
+        </div>
+        <p class="hero-note reveal" style="--d:300ms">
+          <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+          Примеры интерфейса на сайте — демонстрация. Реальные заказы, оплата и GPS-отслеживание пока не работают.
+        </p>
+      </div>
+
+      <div class="hero-visual reveal" style="--d:200ms" aria-label="Демо-пример: план на неделю" role="img">
+        <div class="mock-card">
+          <div class="mock-head">
+            <span class="mock-title">План на неделю</span>
+            <span class="demo-tag">Демо-пример</span>
+          </div>
+          <ul class="mock-list" aria-hidden="true">
+            <li>
+              <span class="mock-ic ic-teal"><svg class="icon"><use href="#i-steth"/></svg></span>
+              <span class="mock-txt"><b>Логопед</b><small>Среда · 15:00</small></span>
+              <span class="pill pill-ok">Подтверждено</span>
+            </li>
+            <li>
+              <span class="mock-ic ic-lilac"><svg class="icon"><use href="#i-home"/></svg></span>
+              <span class="mock-txt"><b>Реабилитация на дому</b><small>Пятница · 11:00</small></span>
+              <span class="pill pill-review">На рассмотрении</span>
+            </li>
+            <li>
+              <span class="mock-ic ic-peach"><svg class="icon"><use href="#i-car"/></svg></span>
+              <span class="mock-txt"><b>Доступный транспорт</b><small>Суббота · 09:30</small></span>
+              <span class="pill pill-sent">Отправлено</span>
+            </li>
+          </ul>
+          <p class="mock-foot" aria-hidden="true">Не реальные данные</p>
+        </div>
+        <div class="float-chip chip-a" aria-hidden="true">
+          <span class="chip-ic"><svg class="icon"><use href="#i-check"/></svg></span>
+          Специалист назначен
+        </div>
+        <div class="float-chip chip-b" aria-hidden="true">
+          <span class="chip-ic chip-ic-peach"><svg class="icon"><use href="#i-grid"/></svg></span>
+          Все заявки — в одном месте
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Мәселе -->
+  <section class="section" id="problem" aria-labelledby="problem-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Проблема</p>
+        <h2 id="problem-title">Один ребёнок — много отдельных процессов</h2>
+        <p class="section-lead">Родителям часто приходится самостоятельно искать и отдельно организовывать каждую нужную ребёнку услугу. Это отнимает много времени и сил, а если что-то задерживается, может задержаться и помощь ребёнку.</p>
+      </div>
+
+      <div class="cards cards-4">
+        <article class="card problem-card reveal" style="--d:0ms">
+          <span class="card-ic ic-teal"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span>
+          <h3>Поиск специалиста</h3>
+          <p>Чтобы найти логопеда, дефектолога, психолога или реабилитолога, приходится просматривать разные источники и связываться с каждым по отдельности.</p>
+        </article>
+        <article class="card problem-card reveal" style="--d:80ms">
+          <span class="card-ic ic-lilac"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span>
+          <h3>Согласование расписания</h3>
+          <p>Занятия, сеансы реабилитации и повседневные планы семьи должны совпадать друг с другом.</p>
+        </article>
+        <article class="card problem-card reveal" style="--d:160ms">
+          <span class="card-ic ic-peach"><svg class="icon" aria-hidden="true"><use href="#i-car"/></svg></span>
+          <h3>Подходящий транспорт</h3>
+          <p>Найти машину со специальным оборудованием под потребности ребёнка и вовремя её организовать непросто.</p>
+        </article>
+        <article class="card problem-card reveal" style="--d:240ms">
+          <span class="card-ic ic-sun"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span>
+          <h3>Всё по отдельности</h3>
+          <p>Когда у каждой услуги свои контакты, своё расписание и свои уведомления, трудно видеть общую картину.</p>
+        </article>
+      </div>
+
+      <div class="bridge reveal">
+        <p><strong>CARELINK</strong> стремится объединить эти процессы на одной платформе.</p>
+        <a class="btn btn-light" href="#how">
+          Посмотреть решение
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Қалай жұмыс істейді -->
+  <section class="section section-tint" id="how" aria-labelledby="how-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Как это работает</p>
+        <h2 id="how-title">Понятный путь для каждого участника</h2>
+        <p class="section-lead">Платформа проектируется для четырёх ролей. Выберите роль, чтобы увидеть её основные шаги.</p>
+      </div>
+
+      <div class="roles reveal">
+        <div class="role-tabs" role="tablist" aria-label="Роли участников">
+          <button class="role-tab" role="tab" id="tab-parent" aria-controls="panel-parent" aria-selected="true">
+            <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>Родитель
+          </button>
+          <button class="role-tab" role="tab" id="tab-specialist" aria-controls="panel-specialist" aria-selected="false" tabindex="-1">
+            <svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg>Специалист
+          </button>
+          <button class="role-tab" role="tab" id="tab-driver" aria-controls="panel-driver" aria-selected="false" tabindex="-1">
+            <svg class="icon" aria-hidden="true"><use href="#i-car"/></svg>Водитель
+          </button>
+          <button class="role-tab" role="tab" id="tab-admin" aria-controls="panel-admin" aria-selected="false" tabindex="-1">
+            <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Администратор
+          </button>
+        </div>
+
+        <div class="role-panel" role="tabpanel" id="panel-parent" aria-labelledby="tab-parent" tabindex="0">
+          <p class="role-intro">Родитель заказывает нужные ребёнку услуги в одном месте и следит за их ходом.</p>
+          <ol class="steps">
+            <li class="step"><span class="step-num">1</span><h3>Регистрация и профиль ребёнка</h3><p>Родитель регистрируется и указывает о потребностях ребёнка только то, что нужно для услуги.</p></li>
+            <li class="step"><span class="step-num">2</span><h3>Заявка на услугу</h3><p>Выбирает, что нужно — специалист, занятие на дому или транспорт, — и отмечает удобное время.</p></li>
+            <li class="step"><span class="step-num">3</span><h3>Подтверждение</h3><p>Когда заявку рассмотрят и назначат специалиста или водителя, придёт уведомление.</p></li>
+            <li class="step"><span class="step-num">4</span><h3>Отслеживание статуса</h3><p>Статусы всех заявок видны на одной странице.</p></li>
+          </ol>
+        </div>
+
+        <div class="role-panel" role="tabpanel" id="panel-specialist" aria-labelledby="tab-specialist" tabindex="0">
+          <p class="role-intro">Специалист управляет своим расписанием и принимает заявки, подходящие по квалификации.</p>
+          <ol class="steps">
+            <li class="step"><span class="step-num">1</span><h3>Профиль и проверка</h3><p>Специалист предоставляет сведения о квалификации, администратор их проверяет.</p></li>
+            <li class="step"><span class="step-num">2</span><h3>Указание расписания</h3><p>Указывает свободное время и район обслуживания.</p></li>
+            <li class="step"><span class="step-num">3</span><h3>Приём заявки</h3><p>Просматривает подходящие заявки, принимает их или отказывается с указанием причины.</p></li>
+            <li class="step"><span class="step-num">4</span><h3>Заметка о занятии</h3><p>После занятия оставляет короткую заметку и сообщает родителю.</p></li>
+          </ol>
+        </div>
+
+        <div class="role-panel" role="tabpanel" id="panel-driver" aria-labelledby="tab-driver" tabindex="0">
+          <p class="role-intro">Водитель принимает поездки на доступном транспорте и отмечает каждый их этап.</p>
+          <ol class="steps">
+            <li class="step"><span class="step-num">1</span><h3>Прохождение проверки</h3><p>Водитель предоставляет документы и сведения о специальном оборудовании машины.</p></li>
+            <li class="step"><span class="step-num">2</span><h3>Приём поездки</h3><p>Принимает заявку на транспорт с указанным маршрутом и временем.</p></li>
+            <li class="step"><span class="step-num">3</span><h3>Статус в пути</h3><p>Отмечает начало поездки, посадку и доставку ребёнка.</p></li>
+            <li class="step"><span class="step-num">4</span><h3>Завершение поездки</h3><p>Когда поездка завершается, родитель получает уведомление.</p></li>
+          </ol>
+        </div>
+
+        <div class="role-panel" role="tabpanel" id="panel-admin" aria-labelledby="tab-admin" tabindex="0">
+          <p class="role-intro">Администратор проверяет участников и следит за качеством и безопасностью услуг.</p>
+          <ol class="steps">
+            <li class="step"><span class="step-num">1</span><h3>Проверка участников</h3><p>Проверяет данные специалистов и водителей и подключает их к платформе.</p></li>
+            <li class="step"><span class="step-num">2</span><h3>Координация заявок</h3><p>Помогает направлять заявки подходящему специалисту или водителю.</p></li>
+            <li class="step"><span class="step-num">3</span><h3>Контроль качества</h3><p>Изучает отзывы и помогает решать возникающие проблемы.</p></li>
+            <li class="step"><span class="step-num">4</span><h3>Защита данных</h3><p>Управляет тем, кто какую информацию может видеть, в зависимости от роли.</p></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Қызметтер -->
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Услуги</p>
+        <h2 id="services-title">Три основных направления</h2>
+        <p class="section-lead">Все услуги планируется организовывать через единую систему заявок. Ниже — предполагаемые возможности каждого направления.</p>
+      </div>
+
+      <div class="cards cards-3">
+        <article class="card service-card reveal" style="--d:0ms">
+          <div class="service-top grad-teal">
+            <span class="card-ic ic-white"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg></span>
+            <span class="plan-tag">Планируется</span>
+          </div>
+          <div class="service-body">
+            <h3>Заявка на вызов специалиста</h3>
+            <p>Отправка заявки специалистам: логопеду, дефектологу, психологу или инструктору ЛФК.</p>
+            <ul class="ticks">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Выбор специалиста</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Выбор удобного времени</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Просмотр статуса заявки</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card service-card reveal" style="--d:90ms">
+          <div class="service-top grad-lilac">
+            <span class="card-ic ic-white"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
+            <span class="plan-tag">Планируется</span>
+          </div>
+          <div class="service-body">
+            <h3>Обучение и реабилитация на дому</h3>
+            <p>Вызов специалиста на дом, чтобы ребёнок получал занятия и сеансы реабилитации, не выходя из дома.</p>
+            <ul class="ticks">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Постоянное расписание</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Короткая заметка о каждом занятии</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>История сеансов</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card service-card reveal" style="--d:180ms">
+          <div class="service-top grad-peach">
+            <span class="card-ic ic-white"><svg class="icon" aria-hidden="true"><use href="#i-car"/></svg></span>
+            <span class="plan-tag">Планируется</span>
+          </div>
+          <div class="service-body">
+            <h3>Заявка на доступный транспорт</h3>
+            <p>Заявка на машину с нужным оборудованием, чтобы доставить ребёнка на занятие, в реабилитационный центр или поликлинику.</p>
+            <ul class="ticks">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Указание нужного оборудования</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Время поездки туда и обратно</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Уведомления о статусе поездки</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Демо -->
+  <section class="section section-demo" id="demo" aria-labelledby="demo-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Демо</p>
+        <h2 id="demo-title">Как может выглядеть статус услуги</h2>
+        <p class="section-lead">Это интерактивный пример будущего интерфейса. Все данные вымышлены: никакие реальные заявки не отправляются и ничьи личные данные не используются.</p>
+      </div>
+
+      <div class="demo-banner reveal" role="note">
+        <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+        <p><strong>Демонстрация.</strong> Выберите заявку и нажмите «Показать следующий этап» — вы увидите, как меняется статус.</p>
+      </div>
+
+      <div class="demo-app reveal" data-demo>
+        <div class="demo-topbar">
+          <span class="demo-app-title">
+            <img class="brand-mark sm" src="assets/img/logo-mark.svg" alt="" width="28" height="28">
+            Мои заявки
+          </span>
+          <span class="demo-ribbon">ДЕМО · не реальные данные</span>
+        </div>
+
+        <div class="demo-body">
+          <div class="demo-list" role="group" aria-label="Список демо-заявок">
+            <!-- JS толтырады -->
+          </div>
+
+          <div class="demo-detail" aria-labelledby="demo-detail-title">
+            <div class="detail-head">
+              <div>
+                <h3 id="demo-detail-title" data-d-title>—</h3>
+                <p class="detail-meta" data-d-meta></p>
+              </div>
+              <span class="pill" data-d-pill></span>
+            </div>
+
+            <dl class="detail-facts">
+              <div><dt>Исполнитель</dt><dd data-d-person></dd></div>
+              <div><dt>О ребёнке</dt><dd>Показываются только сведения, нужные для услуги</dd></div>
+              <div data-d-extra-wrap><dt>Особая потребность</dt><dd data-d-extra></dd></div>
+            </dl>
+
+            <ol class="timeline" data-d-timeline aria-label="Этапы заявки"></ol>
+
+            <div class="route-summary" data-d-map hidden>
+              <p class="route-summary-title">Маршрут кратко (демо)</p>
+              <ol class="route-summary-list">
+                <li><span class="rs-dot rs-from" aria-hidden="true"></span><span><small>Откуда</small>Дом (демо-адрес)</span></li>
+                <li><span class="rs-dot rs-to" aria-hidden="true"></span><span><small>Куда</small>Реабилитационный центр (демо)</span></li>
+              </ol>
+              <p class="route-note">
+                <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+                Маршрут показан только текстом. Отслеживание местоположения в реальном времени (GPS) — возможность будущего.
+              </p>
+            </div>
+
+            <p class="detail-hint" data-d-hint></p>
+
+            <div class="demo-controls">
+              <button class="btn btn-primary" type="button" data-d-next>
+                Показать следующий этап
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </button>
+              <button class="btn btn-ghost" type="button" data-d-reset>
+                <svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg>
+                Начать сначала
+              </button>
+            </div>
+            <p class="sr-only" aria-live="polite" data-d-live></p>
+          </div>
+        </div>
+        <noscript><p class="noscript">Чтобы увидеть демо-интерфейс, включите JavaScript в браузере.</p></noscript>
+      </div>
+
+      <div class="full-demo reveal">
+        <div>
+          <h3>Полное интерактивное демо</h3>
+          <p>Попробуйте отправлять, принимать заявки и обновлять их статус в ролях родителя, специалиста, водителя и администратора. Все данные вымышлены и хранятся только в вашем браузере.</p>
+        </div>
+        <a class="btn btn-primary btn-lg" href="app.html?lang=ru">
+          Открыть демо-приложение
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Артықшылықтар -->
+  <section class="section" id="benefits" aria-labelledby="benefits-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Преимущества</p>
+        <h2 id="benefits-title">Почему одна платформа?</h2>
+        <p class="section-lead">CARELINK призван облегчить родителям повседневную организационную нагрузку.</p>
+      </div>
+
+      <div class="cards cards-3">
+        <article class="card benefit-card reveal" style="--d:0ms">
+          <span class="benefit-ic ic-teal"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span>
+          <h3>Услуги в одном месте</h3>
+          <p>Заявки на специалистов, занятия на дому и транспорт согласуются в одной системе.</p>
+        </article>
+        <article class="card benefit-card reveal" style="--d:90ms">
+          <span class="benefit-ic ic-peach"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>
+          <h3>Экономия времени родителей</h3>
+          <p>Вместо того чтобы искать и согласовывать каждую услугу отдельно, будет достаточно одной заявки.</p>
+        </article>
+        <article class="card benefit-card reveal" style="--d:180ms">
+          <span class="benefit-ic ic-lilac"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg></span>
+          <h3>Статус заявки всегда виден</h3>
+          <p>Можно следить, на каком этапе заявка — от отправки до завершения.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Қауіпсіздік және қолжетімділік -->
+  <section class="section section-tint" id="safety" aria-labelledby="safety-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Безопасность и доступность</p>
+        <h2 id="safety-title">Данные ребёнка требуют особой защиты</h2>
+        <p class="section-lead">Информация о ребёнке с особыми потребностями — здоровье, адрес, распорядок дня — очень чувствительна. Поэтому CARELINK проектируется на основе следующих принципов.</p>
+      </div>
+
+      <div class="safety-grid">
+        <div class="principles">
+          <article class="principle reveal" style="--d:0ms">
+            <span class="card-ic ic-teal"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg></span>
+            <div><h3>Только необходимые данные</h3><p>Запрашивается только информация, действительно нужная для услуги.</p></div>
+          </article>
+          <article class="principle reveal" style="--d:60ms">
+            <span class="card-ic ic-peach"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></span>
+            <div><h3>Согласие родителя</h3><p>Родитель решает, с кем делиться данными ребёнка.</p></div>
+          </article>
+          <article class="principle reveal" style="--d:120ms">
+            <span class="card-ic ic-lilac"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg></span>
+            <div><h3>Доступ по ролям</h3><p>Специалист и водитель видят только информацию, нужную для их задачи.</p></div>
+          </article>
+          <article class="principle reveal" style="--d:180ms">
+            <span class="card-ic ic-sun"><svg class="icon" aria-hidden="true"><use href="#i-badge"/></svg></span>
+            <div><h3>Проверенные участники</h3><p>Планируется, что специалисты и водители будут подключаться к платформе только после проверки.</p></div>
+          </article>
+          <article class="principle reveal" style="--d:240ms">
+            <span class="card-ic ic-teal"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg></span>
+            <div><h3>Защищённое хранение</h3><p>Предусматривается шифрование данных и соблюдение требований законодательства Республики Казахстан о защите персональных данных.</p></div>
+          </article>
+        </div>
+
+        <aside class="access-card reveal" aria-labelledby="access-title">
+          <span class="benefit-ic ic-white"><svg class="icon" aria-hidden="true"><use href="#i-access"/></svg></span>
+          <h3 id="access-title">Удобный интерфейс для всех</h3>
+          <p>Родители, специалисты и водители должны пользоваться платформой без препятствий.</p>
+          <ul class="access-list">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-type"/></svg>Удобочитаемый текст и высокий контраст</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-tap"/></svg>Крупные, удобные для нажатия кнопки</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-keyboard"/></svg>Работа с клавиатуры и с программами экранного доступа</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg>Учёт настройки уменьшения анимации</li>
+          </ul>
+          <p class="access-note">На этом сайте нет регистрации, форм и сбора личных данных.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Жоба туралы -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container about-grid">
+      <div class="reveal">
+        <p class="eyebrow">О проекте</p>
+        <h2 id="about-title">О CARELINK</h2>
+        <p class="about-text">CARELINK — социальный проект. Он вырос из идеи облегчить семьям детей с особыми потребностями поиск и организацию поддержки.</p>
+        <p class="about-text">Сейчас проект находится на стадии концепции: продумано, как должна работать платформа, и создан её демо-образец. При дальнейшем развитии главным ориентиром станет мнение родителей и специалистов.</p>
+        <blockquote class="mission">
+          <span class="mission-label">Наша миссия</span>
+          Сделать поддержку, нужную каждому ребёнку, доступной, согласованной и безопасной.
+        </blockquote>
+      </div>
+
+      <div class="roadmap reveal" style="--d:120ms">
+        <h3 class="roadmap-title">Предполагаемый план развития</h3>
+        <ol class="road">
+          <li class="road-item is-now">
+            <span class="road-dot" aria-hidden="true"></span>
+            <div><b>Концепция и демо</b><small>Текущий этап</small></div>
+          </li>
+          <li class="road-item">
+            <span class="road-dot" aria-hidden="true"></span>
+            <div><b>Обсуждение прототипа с родителями и специалистами</b><small>Следующий шаг</small></div>
+          </li>
+          <li class="road-item">
+            <span class="road-dot" aria-hidden="true"></span>
+            <div><b>Пилотное тестирование</b><small>В будущем</small></div>
+          </li>
+          <li class="road-item">
+            <span class="road-dot" aria-hidden="true"></span>
+            <div><b>Запуск платформы</b><small>В будущем</small></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Байланыс -->
+  <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="contact-card reveal">
+        <div class="contact-copy">
+          <p class="eyebrow eyebrow-light">Контакты</p>
+          <h2 id="contact-title">Есть вопрос о проекте?</h2>
+          <p data-contact-empty>Официальные контакты пока не опубликованы. Когда они будут готовы, они появятся в этом разделе.</p>
+          <p data-contact-filled hidden>Вопросы и предложения о проекте можно отправить через канал ниже.</p>
+        </div>
+        <div class="contact-actions" data-contact-actions></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a class="brand brand-footer" href="#top">
+      <img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="40" height="40">
+      <span class="brand-name">CARE<span class="brand-accent">LINK</span></span>
+    </a>
+    <p class="footer-text">© <span data-year>2026</span> CARELINK. Сайт-презентация проекта. Все примеры интерфейса — демонстрация, а не реальная услуга. <span class="credit">Фото на фоне: <a href="https://unsplash.com/photos/modern-hospital-building-with-trees-in-foreground-aYvI1HC7wM0" target="_blank" rel="noopener">LEDC / Unsplash</a>.</span></p>
+    <a class="footer-top" href="#top">Наверх ↑</a>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

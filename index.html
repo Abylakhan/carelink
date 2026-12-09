@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CARELINK — балаға қажетті қолдау бір платформада</title>
+  <meta name="description" content="CARELINK — ерекше қажеттіліктері бар балалардың ата-аналарын мамандармен, үйде оқыту мен оңалту қызметтерімен және қолжетімді көлікпен байланыстыруға арналған цифрлық платформа жобасы.">
+  <meta name="theme-color" content="#FBF8F4">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CARELINK — балаға қажетті қолдау бір платформада">
+  <meta property="og:description" content="Ата-аналарды мамандармен, үйде оқыту мен оңалту қызметтерімен және қолжетімді көлікпен байланыстыруға арналған платформа жобасы.">
+  <meta property="og:locale" content="kk_KZ">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <link rel="alternate" hreflang="kk" href="index.html">
+  <link rel="alternate" hreflang="ru" href="ru.html">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- Белгішелер жиынтығы -->
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M3 16.5V10a2 2 0 0 1 2-2h9.5l4 4H19a2 2 0 0 1 2 2v2.5"/><circle cx="7.5" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9.5 17H15M3 16.5V17h2.5M19 17h2v-.5"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2" transform="rotate(8 17.5 6.5)"/><rect x="3" y="14" width="7" height="7" rx="2" transform="rotate(-6 6.5 17.5)"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2v0a2 2 0 0 0 2 2h13"/><path d="M8 7h7"/></symbol>
+  <symbol id="i-steth" viewBox="0 0 24 24"><path d="M6 3H5v6a5 5 0 0 0 10 0V3h-1"/><path d="M10 14v1.5a5 5 0 0 0 10 0V13"/><circle cx="20" cy="11" r="2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-access" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5c2.3.7 4.6 1 7 1s4.7-.3 7-1M12 9.5V14m0 0-3 6.5m3-6.5 3 6.5"/></symbol>
+  <symbol id="i-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.7 1.7 3.3-3.2"/><path d="M8.5 14 7 21l5-2.5 5 2.5-1.5-7"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14h6"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.2a4.2 4.2 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></symbol>
+  <symbol id="i-type" viewBox="0 0 24 24"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></symbol>
+  <symbol id="i-tap" viewBox="0 0 24 24"><path d="M9 12V5.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0V12m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-.6a6 6 0 0 1-4.9-2.6l-2.3-3.3a1.6 1.6 0 0 1 2.5-2L9 15"/></symbol>
+  <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6-5.7-6-11a6 6 0 0 1 12 0c0 5.3-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Негізгі мазмұнға өту</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="CARELINK — басты бет">
+      <img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="40" height="40">
+      <span class="brand-name">CARE<span class="brand-accent">LINK</span></span>
+    </a>
+
+    <a class="lang-link" href="ru.html" hreflang="ru" lang="ru" aria-label="Русская версия сайта">РУС</a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+      <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      <span class="sr-only">Мәзірді ашу</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Негізгі мәзір">
+      <ul>
+        <li><a href="#problem">Мәселе</a></li>
+        <li><a href="#how">Қалай жұмыс істейді</a></li>
+        <li><a href="#services">Қызметтер</a></li>
+        <li><a href="#safety">Қауіпсіздік</a></li>
+        <li><a href="#about">Жоба туралы</a></li>
+      </ul>
+      <a class="btn btn-primary btn-sm nav-cta" href="app.html?lang=kk">Демоны ашу</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1. Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="hero-photo"></span>
+      <span class="hero-frost"></span>
+      <span class="blob blob-a"></span>
+      <span class="blob blob-b"></span>
+      <span class="blob blob-c"></span>
+    </div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="status-badge reveal"><span class="dot" aria-hidden="true"></span>Жоба әзірлену кезеңінде</p>
+        <h1 id="hero-title" class="hero-title reveal" style="--d:60ms">CARELINK</h1>
+        <p class="hero-tagline reveal" style="--d:120ms">Балаға қажетті қолдау — <span class="hl">бір платформада</span>.</p>
+        <p class="hero-lead reveal" style="--d:180ms">
+          CARELINK — ерекше қажеттіліктері бар балалардың ата-аналарын мамандармен, үйде оқыту мен оңалту қызметтерімен және қолжетімді көлікпен байланыстыруға арналған цифрлық платформа жобасы. Мақсатымыз — әр балаға қажетті қолдауды қолжетімді, үйлесімді әрі қауіпсіз ету.
+        </p>
+        <div class="hero-actions reveal" style="--d:240ms">
+          <a class="btn btn-primary btn-lg" href="#how">
+            Қалай жұмыс істейтінін көру
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="app.html?lang=kk">Интерактивті демоны ашу</a>
+        </div>
+        <p class="hero-note reveal" style="--d:300ms">
+          <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+          Сайттағы интерфейс үлгілері — демонстрация. Нақты тапсырыс, төлем және GPS бақылау әзірге іске қосылмаған.
+        </p>
+      </div>
+
+      <div class="hero-visual reveal" style="--d:200ms" aria-label="Демо үлгі: аптаның жоспары" role="img">
+        <div class="mock-card">
+          <div class="mock-head">
+            <span class="mock-title">Аптаның жоспары</span>
+            <span class="demo-tag">Демо үлгі</span>
+          </div>
+          <ul class="mock-list" aria-hidden="true">
+            <li>
+              <span class="mock-ic ic-teal"><svg class="icon"><use href="#i-steth"/></svg></span>
+              <span class="mock-txt"><b>Логопед</b><small>Сәрсенбі · 15:00</small></span>
+              <span class="pill pill-ok">Бекітілді</span>
+            </li>
+            <li>
+              <span class="mock-ic ic-lilac"><svg class="icon"><use href="#i-home"/></svg></span>
+              <span class="mock-txt"><b>Үйдегі оңалту</b><small>Жұма · 11:00</small></span>
+              <span class="pill pill-review">Қаралуда</span>
+            </li>
+            <li>
+              <span class="mock-ic ic-peach"><svg class="icon"><use href="#i-car"/></svg></span>
+              <span class="mock-txt"><b>Қолжетімді көлік</b><small>Сенбі · 09:30</small></span>
+              <span class="pill pill-sent">Жіберілді</span>
+            </li>
+          </ul>
+          <p class="mock-foot" aria-hidden="true">Нақты деректер емес</p>
+        </div>
+        <div class="float-chip chip-a" aria-hidden="true">
+          <span class="chip-ic"><svg class="icon"><use href="#i-check"/></svg></span>
+          Маман бекітілді
+        </div>
+        <div class="float-chip chip-b" aria-hidden="true">
+          <span class="chip-ic chip-ic-peach"><svg class="icon"><use href="#i-grid"/></svg></span>
+          Барлық сұрау — бір жерде
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Мәселе -->
+  <section class="section" id="problem" aria-labelledby="problem-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Мәселе</p>
+        <h2 id="problem-title">Бір балаға — бірнеше бөлек процесс</h2>
+        <p class="section-lead">Ата-аналар бала үшін қажетті әр қызметті жиі өз бетінше іздеп, бөлек ұйымдастыруға мәжбүр. Бұл көп уақыт пен күш алады, ал бір нәрсе кешіксе, балаға арналған қолдау да кешігуі мүмкін.</p>
+      </div>
+
+      <div class="cards cards-4">
+        <article class="card problem-card reveal" style="--d:0ms">
+          <span class="card-ic ic-teal"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span>
+          <h3>Маман іздеу</h3>
+          <p>Логопед, дефектолог, психолог немесе оңалту маманын табу үшін түрлі дереккөздерді қарап, әрқайсысына жеке хабарласу қажет.</p>
+        </article>
+        <article class="card problem-card reveal" style="--d:80ms">
+          <span class="card-ic ic-lilac"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span>
+          <h3>Кестені үйлестіру</h3>
+          <p>Сабақтар, оңалту сеанстары және отбасының күнделікті жоспары бір-біріне сәйкес келуі керек.</p>
+        </article>
+        <article class="card problem-card reveal" style="--d:160ms">
+          <span class="card-ic ic-peach"><svg class="icon" aria-hidden="true"><use href="#i-car"/></svg></span>
+          <h3>Қолайлы көлік</h3>
+          <p>Баланың қажеттілігіне сай, арнайы жабдығы бар көлікті табу және оны уақытында ұйымдастыру оңай емес.</p>
+        </article>
+        <article class="card problem-card reveal" style="--d:240ms">
+          <span class="card-ic ic-sun"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span>
+          <h3>Бәрі бөлек-бөлек</h3>
+          <p>Әр қызметтің өз байланысы, өз кестесі және өз хабарламалары болғанда, жалпы көріністі ұстап тұру қиын.</p>
+        </article>
+      </div>
+
+      <div class="bridge reveal">
+        <p><strong>CARELINK</strong> осы процестерді бір платформаға біріктіруді көздейді.</p>
+        <a class="btn btn-light" href="#how">
+          Шешімді көру
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Қалай жұмыс істейді -->
+  <section class="section section-tint" id="how" aria-labelledby="how-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Қалай жұмыс істейді</p>
+        <h2 id="how-title">Әр қатысушыға — түсінікті жол</h2>
+        <p class="section-lead">Платформа төрт рөлге арналып жобалануда. Рөлді таңдап, оның негізгі қадамдарын көріңіз.</p>
+      </div>
+
+      <div class="roles reveal">
+        <div class="role-tabs" role="tablist" aria-label="Қатысушы рөлдері">
+          <button class="role-tab" role="tab" id="tab-parent" aria-controls="panel-parent" aria-selected="true">
+            <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>Ата-ана
+          </button>
+          <button class="role-tab" role="tab" id="tab-specialist" aria-controls="panel-specialist" aria-selected="false" tabindex="-1">
+            <svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg>Маман
+          </button>
+          <button class="role-tab" role="tab" id="tab-driver" aria-controls="panel-driver" aria-selected="false" tabindex="-1">
+            <svg class="icon" aria-hidden="true"><use href="#i-car"/></svg>Жүргізуші
+          </button>
+          <button class="role-tab" role="tab" id="tab-admin" aria-controls="panel-admin" aria-selected="false" tabindex="-1">
+            <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Әкімші
+          </button>
+        </div>
+
+        <div class="role-panel" role="tabpanel" id="panel-parent" aria-labelledby="tab-parent" tabindex="0">
+          <p class="role-intro">Ата-ана бала үшін қажетті қызметтерді бір жерден сұрайды және олардың барысын бақылайды.</p>
+          <ol class="steps">
+            <li class="step"><span class="step-num">1</span><h3>Тіркелу және бала профилі</h3><p>Ата-ана тіркеліп, баланың қажеттіліктері туралы тек қызметке керек ақпаратты көрсетеді.</p></li>
+            <li class="step"><span class="step-num">2</span><h3>Қызмет сұрауы</h3><p>Маман, үйдегі сабақ немесе көлік қажет екенін таңдап, ыңғайлы уақытты белгілейді.</p></li>
+            <li class="step"><span class="step-num">3</span><h3>Растау</h3><p>Сұрау қаралып, маман немесе жүргізуші бекітілгенде хабарлама келеді.</p></li>
+            <li class="step"><span class="step-num">4</span><h3>Күйді бақылау</h3><p>Барлық сұраулардың күйі бір беттен көрініп тұрады.</p></li>
+          </ol>
+        </div>
+
+        <div class="role-panel" role="tabpanel" id="panel-specialist" aria-labelledby="tab-specialist" tabindex="0">
+          <p class="role-intro">Маман өз кестесін басқарып, біліктілігіне сәйкес келетін сұрауларды қабылдайды.</p>
+          <ol class="steps">
+            <li class="step"><span class="step-num">1</span><h3>Профиль және тексеру</h3><p>Маман біліктілігі туралы мәліметтерін ұсынады, оларды әкімші тексереді.</p></li>
+            <li class="step"><span class="step-num">2</span><h3>Кестені белгілеу</h3><p>Бос уақытын және қызмет көрсететін аймағын көрсетеді.</p></li>
+            <li class="step"><span class="step-num">3</span><h3>Сұрауды қабылдау</h3><p>Өзіне сәйкес сұрауларды қарап, қабылдайды немесе себебін көрсетіп бас тартады.</p></li>
+            <li class="step"><span class="step-num">4</span><h3>Сабақ туралы белгі</h3><p>Сабақ аяқталған соң қысқа белгі қалдырып, ата-анаға хабар береді.</p></li>
+          </ol>
+        </div>
+
+        <div class="role-panel" role="tabpanel" id="panel-driver" aria-labelledby="tab-driver" tabindex="0">
+          <p class="role-intro">Жүргізуші қолжетімді көлік сапарларын қабылдап, олардың әр кезеңін белгілейді.</p>
+          <ol class="steps">
+            <li class="step"><span class="step-num">1</span><h3>Тексеруден өту</h3><p>Жүргізуші құжаттарын және көліктің арнайы жабдығы туралы мәліметті ұсынады.</p></li>
+            <li class="step"><span class="step-num">2</span><h3>Сапарды қабылдау</h3><p>Бағыты мен уақыты көрсетілген көлік сұрауын қабылдайды.</p></li>
+            <li class="step"><span class="step-num">3</span><h3>Жолдағы күй</h3><p>Сапар басталғанын, баланы алғанын және жеткізгенін белгілейді.</p></li>
+            <li class="step"><span class="step-num">4</span><h3>Сапарды аяқтау</h3><p>Сапар аяқталғанда ата-ана бұл туралы хабарлама алады.</p></li>
+          </ol>
+        </div>
+
+        <div class="role-panel" role="tabpanel" id="panel-admin" aria-labelledby="tab-admin" tabindex="0">
+          <p class="role-intro">Әкімші қатысушыларды тексеріп, қызметтердің сапасы мен қауіпсіздігін қадағалайды.</p>
+          <ol class="steps">
+            <li class="step"><span class="step-num">1</span><h3>Қатысушыларды тексеру</h3><p>Мамандар мен жүргізушілердің мәліметтерін тексеріп, платформаға қосады.</p></li>
+            <li class="step"><span class="step-num">2</span><h3>Сұрауларды үйлестіру</h3><p>Сұрауларды сәйкес маманға немесе жүргізушіге бағыттауға көмектеседі.</p></li>
+            <li class="step"><span class="step-num">3</span><h3>Сапаны қадағалау</h3><p>Кері байланысты қарап, мәселе туындаса, оны шешуге көмектеседі.</p></li>
+            <li class="step"><span class="step-num">4</span><h3>Деректерді қорғау</h3><p>Кімнің қандай ақпаратты көре алатынын рөлдер бойынша басқарады.</p></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Қызметтер -->
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Қызметтер</p>
+        <h2 id="services-title">Үш негізгі бағыт</h2>
+        <p class="section-lead">Барлық қызметті бір сұрау жүйесі арқылы ұйымдастыру жоспарланып отыр. Төменде — әр бағыттың болжамды мүмкіндіктері.</p>
+      </div>
+
+      <div class="cards cards-3">
+        <article class="card service-card reveal" style="--d:0ms">
+          <div class="service-top grad-teal">
+            <span class="card-ic ic-white"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg></span>
+            <span class="plan-tag">Жоспарлануда</span>
+          </div>
+          <div class="service-body">
+            <h3>Маман шақыру сұрауы</h3>
+            <p>Логопед, дефектолог, психолог немесе емдік дене шынықтыру нұсқаушысы сияқты мамандарға сұрау жіберу.</p>
+            <ul class="ticks">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Маман түрін таңдау</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Ыңғайлы уақытты ұсыну</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Сұрау күйін көру</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card service-card reveal" style="--d:90ms">
+          <div class="service-top grad-lilac">
+            <span class="card-ic ic-white"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
+            <span class="plan-tag">Жоспарлануда</span>
+          </div>
+          <div class="service-body">
+            <h3>Үйде оқыту және оңалту</h3>
+            <p>Бала үйден шықпай-ақ сабақ пен оңалту сеанстарын алуы үшін маманды үйге шақыру.</p>
+            <ul class="ticks">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Тұрақты кесте құру</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Әр сабақ туралы қысқа белгі</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Сеанстар тарихы</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card service-card reveal" style="--d:180ms">
+          <div class="service-top grad-peach">
+            <span class="card-ic ic-white"><svg class="icon" aria-hidden="true"><use href="#i-car"/></svg></span>
+            <span class="plan-tag">Жоспарлануда</span>
+          </div>
+          <div class="service-body">
+            <h3>Қолжетімді көлік сұрауы</h3>
+            <p>Баланы сабаққа, оңалту орталығына немесе емханаға жеткізу үшін қажетті жабдығы бар көлікке сұрау беру.</p>
+            <ul class="ticks">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Арнайы жабдық қажеттілігін көрсету</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Бару және қайту уақыты</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Сапар күйі туралы хабарлама</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Демо -->
+  <section class="section section-demo" id="demo" aria-labelledby="demo-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Демо</p>
+        <h2 id="demo-title">Қызмет күйі қалай көрінуі мүмкін</h2>
+        <p class="section-lead">Бұл — болашақ интерфейстің интерактивті үлгісі. Барлық деректер ойдан құрастырылған: ешқандай нақты сұрау жіберілмейді және ешкімнің жеке деректері қолданылмайды.</p>
+      </div>
+
+      <div class="demo-banner reveal" role="note">
+        <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+        <p><strong>Демонстрация.</strong> Сұрау түрін таңдап, «Келесі кезеңді көрсету» батырмасын басыңыз — күйдің қалай өзгеретінін көресіз.</p>
+      </div>
+
+      <div class="demo-app reveal" data-demo>
+        <div class="demo-topbar">
+          <span class="demo-app-title">
+            <img class="brand-mark sm" src="assets/img/logo-mark.svg" alt="" width="28" height="28">
+            Менің сұрауларым
+          </span>
+          <span class="demo-ribbon">ДЕМО · нақты деректер емес</span>
+        </div>
+
+        <div class="demo-body">
+          <div class="demo-list" role="group" aria-label="Демо сұраулар тізімі">
+            <!-- JS толтырады -->
+          </div>
+
+          <div class="demo-detail" aria-labelledby="demo-detail-title">
+            <div class="detail-head">
+              <div>
+                <h3 id="demo-detail-title" data-d-title>—</h3>
+                <p class="detail-meta" data-d-meta></p>
+              </div>
+              <span class="pill" data-d-pill></span>
+            </div>
+
+            <dl class="detail-facts">
+              <div><dt>Орындаушы</dt><dd data-d-person></dd></div>
+              <div><dt>Бала туралы</dt><dd>Тек қызметке қажет мәлімет көрсетіледі</dd></div>
+              <div data-d-extra-wrap><dt>Ерекше қажеттілік</dt><dd data-d-extra></dd></div>
+            </dl>
+
+            <ol class="timeline" data-d-timeline aria-label="Сұрау кезеңдері"></ol>
+
+            <div class="route-summary" data-d-map hidden>
+              <p class="route-summary-title">Маршрут қысқаша (демо)</p>
+              <ol class="route-summary-list">
+                <li><span class="rs-dot rs-from" aria-hidden="true"></span><span><small>Қайдан</small>Үй (демо мекенжай)</span></li>
+                <li><span class="rs-dot rs-to" aria-hidden="true"></span><span><small>Қайда</small>Оңалту орталығы (демо)</span></li>
+              </ol>
+              <p class="route-note">
+                <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+                Маршрут тек мәтін түрінде көрсетіледі. Нақты уақыттағы орналасуды (GPS) бақылау — болашақтағы мүмкіндік.
+              </p>
+            </div>
+
+            <p class="detail-hint" data-d-hint></p>
+
+            <div class="demo-controls">
+              <button class="btn btn-primary" type="button" data-d-next>
+                Келесі кезеңді көрсету
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </button>
+              <button class="btn btn-ghost" type="button" data-d-reset>
+                <svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg>
+                Басынан бастау
+              </button>
+            </div>
+            <p class="sr-only" aria-live="polite" data-d-live></p>
+          </div>
+        </div>
+        <noscript><p class="noscript">Демо интерфейсті көру үшін браузерде JavaScript қосулы болуы керек.</p></noscript>
+      </div>
+
+      <div class="full-demo reveal">
+        <div>
+          <h3>Толық интерактивті демо</h3>
+          <p>Ата-ана, маман, жүргізуші және әкімші рөлдерінде сұрау жіберіп, қабылдап, күйін жаңартып көріңіз. Барлық деректер ойдан құрастырылған және тек сіздің браузеріңізде сақталады.</p>
+        </div>
+        <a class="btn btn-primary btn-lg" href="app.html?lang=kk">
+          Демо қосымшаны ашу
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Артықшылықтар -->
+  <section class="section" id="benefits" aria-labelledby="benefits-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Артықшылықтар</p>
+        <h2 id="benefits-title">Неге бір платформа?</h2>
+        <p class="section-lead">CARELINK ата-ананың күнделікті ұйымдастыру жүгін жеңілдетуге бағытталған.</p>
+      </div>
+
+      <div class="cards cards-3">
+        <article class="card benefit-card reveal" style="--d:0ms">
+          <span class="benefit-ic ic-teal"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span>
+          <h3>Қызметтер бір жерде</h3>
+          <p>Маман, үйдегі сабақ және көлік сұраулары бір жүйеде үйлестіріледі.</p>
+        </article>
+        <article class="card benefit-card reveal" style="--d:90ms">
+          <span class="benefit-ic ic-peach"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>
+          <h3>Ата-ананың уақыты үнемделеді</h3>
+          <p>Әр қызметті бөлек іздеп, бөлек келісудің орнына бір сұрау жіберу жеткілікті болады.</p>
+        </article>
+        <article class="card benefit-card reveal" style="--d:180ms">
+          <span class="benefit-ic ic-lilac"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg></span>
+          <h3>Сұрау күйі көрініп тұрады</h3>
+          <p>Сұраудың қай кезеңде екенін — жіберілгенінен аяқталғанына дейін — бақылауға болады.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Қауіпсіздік және қолжетімділік -->
+  <section class="section section-tint" id="safety" aria-labelledby="safety-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Қауіпсіздік және қолжетімділік</p>
+        <h2 id="safety-title">Баланың деректері ерекше қорғауды қажет етеді</h2>
+        <p class="section-lead">Ерекше қажеттіліктері бар бала туралы ақпарат — денсаулығы, мекенжайы, күнделікті кестесі — өте сезімтал. Сондықтан CARELINK келесі қағидаттарға сүйеніп жобалануда.</p>
+      </div>
+
+      <div class="safety-grid">
+        <div class="principles">
+          <article class="principle reveal" style="--d:0ms">
+            <span class="card-ic ic-teal"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg></span>
+            <div><h3>Тек қажетті деректер</h3><p>Қызметке шынымен керек ақпарат қана сұралады.</p></div>
+          </article>
+          <article class="principle reveal" style="--d:60ms">
+            <span class="card-ic ic-peach"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></span>
+            <div><h3>Ата-ананың келісімі</h3><p>Баланың деректерін кіммен бөлісуді ата-ана шешеді.</p></div>
+          </article>
+          <article class="principle reveal" style="--d:120ms">
+            <span class="card-ic ic-lilac"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg></span>
+            <div><h3>Рөлге сай қолжетімділік</h3><p>Маман мен жүргізуші өз міндетіне қажет ақпаратты ғана көреді.</p></div>
+          </article>
+          <article class="principle reveal" style="--d:180ms">
+            <span class="card-ic ic-sun"><svg class="icon" aria-hidden="true"><use href="#i-badge"/></svg></span>
+            <div><h3>Тексерілген қатысушылар</h3><p>Мамандар мен жүргізушілер платформаға тексеруден кейін ғана қосылады деп жоспарлануда.</p></div>
+          </article>
+          <article class="principle reveal" style="--d:240ms">
+            <span class="card-ic ic-teal"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg></span>
+            <div><h3>Қорғалған сақтау</h3><p>Деректерді шифрлау және Қазақстан Республикасының дербес деректерді қорғау туралы заңнамасының талаптарын сақтау көзделеді.</p></div>
+          </article>
+        </div>
+
+        <aside class="access-card reveal" aria-labelledby="access-title">
+          <span class="benefit-ic ic-white"><svg class="icon" aria-hidden="true"><use href="#i-access"/></svg></span>
+          <h3 id="access-title">Барлығына ыңғайлы интерфейс</h3>
+          <p>Платформаны ата-аналар, мамандар және жүргізушілер кедергісіз қолдана алуы керек.</p>
+          <ul class="access-list">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-type"/></svg>Оқуға жеңіл мәтін және жоғары контраст</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-tap"/></svg>Үлкен, басуға ыңғайлы батырмалар</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-keyboard"/></svg>Пернетақтамен және экран оқу бағдарламаларымен жұмыс</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg>Анимацияны азайту баптауын ескеру</li>
+          </ul>
+          <p class="access-note">Бұл сайтта тіркелу, форма немесе жеке деректерді жинау жоқ.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Жоба туралы -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container about-grid">
+      <div class="reveal">
+        <p class="eyebrow">Жоба туралы</p>
+        <h2 id="about-title">CARELINK туралы</h2>
+        <p class="about-text">CARELINK — әлеуметтік бағыттағы жоба. Ол ерекше қажеттіліктері бар балалардың отбасыларына қолдау іздеу мен ұйымдастыру жүгін жеңілдету идеясынан туды.</p>
+        <p class="about-text">Қазір жоба тұжырымдама кезеңінде: платформаның қалай жұмыс істеуі керегі жобаланып, оның демо үлгісі жасалды. Жобаны әрі қарай дамытуда ата-аналар мен мамандардың пікірі басты бағдар болмақ.</p>
+        <blockquote class="mission">
+          <span class="mission-label">Миссиямыз</span>
+          Әр балаға қажетті қолдауды қолжетімді, үйлесімді әрі қауіпсіз ету.
+        </blockquote>
+      </div>
+
+      <div class="roadmap reveal" style="--d:120ms">
+        <h3 class="roadmap-title">Болжамды даму жолы</h3>
+        <ol class="road">
+          <li class="road-item is-now">
+            <span class="road-dot" aria-hidden="true"></span>
+            <div><b>Тұжырымдама және демо</b><small>Қазіргі кезең</small></div>
+          </li>
+          <li class="road-item">
+            <span class="road-dot" aria-hidden="true"></span>
+            <div><b>Прототипті ата-аналармен және мамандармен талқылау</b><small>Келесі қадам</small></div>
+          </li>
+          <li class="road-item">
+            <span class="road-dot" aria-hidden="true"></span>
+            <div><b>Пилоттық сынақ</b><small>Болашақта</small></div>
+          </li>
+          <li class="road-item">
+            <span class="road-dot" aria-hidden="true"></span>
+            <div><b>Платформаны іске қосу</b><small>Болашақта</small></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Байланыс -->
+  <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="contact-card reveal">
+        <div class="contact-copy">
+          <p class="eyebrow eyebrow-light">Байланыс</p>
+          <h2 id="contact-title">Жобаға қатысты сұрағыңыз бар ма?</h2>
+          <p data-contact-empty>Ресми байланыс арналары әзірге жарияланбаған. Олар дайын болғанда осы бөлімде көрсетіледі.</p>
+          <p data-contact-filled hidden>Жоба туралы сұрақтарыңызды немесе ұсыныстарыңызды төмендегі арна арқылы жолдай аласыз.</p>
+        </div>
+        <div class="contact-actions" data-contact-actions></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a class="brand brand-footer" href="#top">
+      <img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="40" height="40">
+      <span class="brand-name">CARE<span class="brand-accent">LINK</span></span>
+    </a>
+    <p class="footer-text">© <span data-year>2026</span> CARELINK. Жобаны таныстыру сайты. Барлық интерфейс үлгілері — демонстрация, нақты қызмет емес. <span class="credit">Фон фотосы: <a href="https://unsplash.com/photos/modern-hospital-building-with-trees-in-foreground-aYvI1HC7wM0" target="_blank" rel="noopener">LEDC / Unsplash</a>.</span></p>
+    <a class="footer-top" href="#top">Жоғарыға оралу ↑</a>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
